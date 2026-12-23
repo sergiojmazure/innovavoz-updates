@@ -3,6 +3,28 @@
     <channel>
         <title>InnovaVoz</title>
         <item>
+            <title>2.10.1</title>
+            <pubDate>Tue, 22 Dec 2026 23:38:03 -0500</pubDate>
+            <sparkle:version>52</sparkle:version>
+            <sparkle:shortVersionString>2.10.1</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <description><![CDATA[
+                <h3>NookIA 2.10.1</h3>
+                <ul>
+                    <li><b>Tus agentes, de un vistazo</b>: un widget del notch y un panel propio (⌃⌥A) dicen qué hacen Claude, ChatGPT, Hermes y Antigravity, y cuál te necesita. Se configura en Ajustes › Agentes.</li>
+                    <li><b>Clásico píxel, otro reproductor</b>: como los de los años 2000, con ecualizador y lista. Se elige en el menú del reproductor; el Clásico 2000 sigue ahí.</li>
+                    <li><b>Mantener despierto, en el notch</b>: un widget con el tiempo que queda y botones para 1, 2 o 4 horas, o hasta que lo apagues.</li>
+                    <li><b>Las teclas de brillo, para el monitor que elijas</b>: haz clic en la tarjeta de un monitor, en Pantallas, y las teclas de brillo del teclado lo cambian a él.</li>
+                    <li><b>Un atajo para cada captura</b>: todos se cambian o se quitan en Ajustes › Capturas.</li>
+                    <li><b>El menú del notch, en cualquier parte</b>: clic derecho en cualquier punto del notch abierto para añadir o editar widgets.</li>
+                    <li><b>El notch se ajusta a sus widgets</b>: cada página tiene el ancho de los suyos, y un widget solo ya no se estira.</li>
+                    <li><b>Arreglos</b>: los botones de los extremos de la barra de abajo del notch responden siempre, y los iconos de la barra de menús que muestras un momento se vuelven a ocultar también con dos pantallas.</li>
+                </ul>
+                <p>Tus ajustes, historial y notas se conservan.</p>
+            ]]></description>
+            <enclosure url="https://github.com/sergiojmazure/innovavoz-updates/releases/download/v2.10.1/NookIA-2.10.1-52.zip" type="application/octet-stream" sparkle:edSignature="BYNA0PjYTQekqBXVYCSu3hclqDesvD1gbvs4LhcGmlRQ0aoa+RgahqTXvPNXIq1NaZNEyJu/TZuuFSC1iM//DQ==" length="21984019"/>
+        </item>
+        <item>
             <title>2.9</title>
             <pubDate>Wed, 09 Dec 2026 16:21:32 -0500</pubDate>
             <sparkle:version>50</sparkle:version>
